@@ -14,7 +14,7 @@ date-format: "D [de] MMMM [de] YYYY"
 
 website:
   title: "IA y agentes en Business Central"
-  description: "Libro vivo sobre inteligencia artificial y agentes en Microsoft Dynamics 365 Business Central: Copilot, los agentes que trae de serie y los que se construyen con el stack de Microsoft. Escrito por un consultor funcional mientras estudia y prueba en un sandbox."
+  description: "Libro vivo sobre inteligencia artificial y agentes en Microsoft Dynamics 365 Business Central: Copilot, los agentes que trae de serie y los que se construyen con el stack de Microsoft. Escrito por un consultor de Business Central mientras estudia y prueba en un sandbox."
   site-url: https://libro.javiercava.com/
   repo-url: https://github.com/JavierCavaGonzalez/base-de-conocimiento
   repo-actions: [issue]
@@ -23,27 +23,18 @@ website:
   search:
     location: navbar
     type: overlay
-  # Primer nivel de la cabecera: la misma navegación que javiercava.com, para que el libro sea una sección más de la web.
-  announcement:
-    type: primary
-    dismissable: false
-    position: above-navbar
-    content: >-
-      <nav class="barra-global" aria-label="javiercava.com">
-      <a class="barra-logo" href="https://javiercava.com/"><img src="/marca/logo-javier-cava.webp" alt="Javier Cava" width="300" height="112"></a>
-      <ul class="barra-enlaces">
-      <li><a href="https://javiercava.com/ia-en-business-central">Business Central</a></li>
-      <li><a href="https://javiercava.com/ia-en-power-bi">Power BI</a></li>
-      <li><a href="https://javiercava.com/blog">Blog</a></li>
-      <li><a href="/" aria-current="page">Libro</a></li>
-      <li><a href="https://javiercava.com/sobrejaviercava">Sobre mí</a></li>
-      <li><a class="barra-contacto" href="https://javiercava.com/sobrejaviercava#hablamos">Contacto</a></li>
-      </ul>
-      </nav>
   navbar:
+    # Fija: la altura no cambia mientras se lee. En el móvil la esconde marca/libro.js sin mover el texto.
+    pinned: true
     collapse-below: xl
+    title: false
+    logo: marca/logo.webp
+    logo-alt: "Javier Cava, ir a javiercava.com"
+    logo-href: https://www.javiercava.com/
     left:
-      - text: "Libro"
+      - text: "El libro"
+        href: index.qmd
+      - text: "Capítulos"
         href: libro/index.qmd
       - text: "Ejercicios"
         href: ejercicios/index.qmd
@@ -53,9 +44,9 @@ website:
         href: diario/index.qmd
       - text: "Escaparate"
         href: escaparate/index.qmd
-    right:
       - text: "Sobre el libro"
         href: sobre.qmd
+    right:
       - text: "Suscripción"
         href: suscripcion.qmd
   sidebar:
@@ -68,56 +59,126 @@ website:
           href: libro/index.qmd
         - section: "Parte I · Entender"
           contents:
-            - libro/01-que-es-un-agente.qmd
-            - libro/02-el-agente-que-menos-decide.qmd
-            - libro/03-copilot-en-business-central.qmd
-            - libro/04-los-agentes-que-ya-trae-business-central.qmd
+            - text: "1. Qué es un agente"
+              href: libro/01-que-es-un-agente.qmd
+            - text: "2. El agente que menos decide"
+              href: libro/02-el-agente-que-menos-decide.qmd
+            - text: "3. Copilot y lo que trae de serie"
+              href: libro/03-copilot-en-business-central.qmd
+            - text: "4. Los agentes que ya trae"
+              href: libro/04-los-agentes-que-ya-trae-business-central.qmd
         - section: "Parte II · Controlar"
           contents:
-            - libro/05-permisos-identidad-y-auditoria.qmd
-            - libro/06-observar-y-evaluar.qmd
+            - text: "5. Permisos y auditoría"
+              href: libro/05-permisos-identidad-y-auditoria.qmd
+            - text: "6. Observar y evaluar"
+              href: libro/06-observar-y-evaluar.qmd
         - section: "Parte III · Construir"
           contents:
-            - libro/07-agent-designer.qmd
-            - libro/08-copilot-studio-y-el-servidor-mcp.qmd
-            - libro/09-orquestar-agent-framework-y-logic-apps.qmd
-            - libro/10-microsoft-foundry.qmd
-            - libro/11-agentes-y-copilot-en-al.qmd
-            - libro/12-protocolos-y-seguridad.qmd
+            - text: "7. Agent Designer"
+              href: libro/07-agent-designer.qmd
+            - text: "8. Copilot Studio y MCP"
+              href: libro/08-copilot-studio-y-el-servidor-mcp.qmd
+            - text: "9. Agent Framework y Logic Apps"
+              href: libro/09-orquestar-agent-framework-y-logic-apps.qmd
+            - text: "10. Microsoft Foundry"
+              href: libro/10-microsoft-foundry.qmd
+            - text: "11. Agentes y Copilot en AL"
+              href: libro/11-agentes-y-copilot-en-al.qmd
+            - text: "12. Protocolos y seguridad"
+              href: libro/12-protocolos-y-seguridad.qmd
         - section: "Parte IV · Operar"
           contents:
-            - libro/13-la-torre-de-control.qmd
-            - libro/14-produccion-y-adopcion.qmd
+            - text: "13. La torre de control"
+              href: libro/13-la-torre-de-control.qmd
+            - text: "14. Producción y adopción"
+              href: libro/14-produccion-y-adopcion.qmd
     - id: conocimiento
       title: "Base de conocimiento"
       style: docked
       collapse-level: 1
       contents:
         - conocimiento/index.qmd
-        - auto: conocimiento/fichas
-        - auto: conocimiento/conceptos
-        - auto: conocimiento/laboratorios
+        - section: conocimiento/fichas/index.qmd
+          contents: "conocimiento/fichas/*.qmd"
+        - section: conocimiento/conceptos/index.qmd
+          contents: "conocimiento/conceptos/*.qmd"
+        - conocimiento/laboratorios/index.qmd
+  # El pie de javiercava.com: la marca, las páginas del libro y el menú de la web.
   page-footer:
-    left: "© 2026 Javier Cava González · Texto CC BY-NC-SA 4.0 · Código MIT"
-    center: "[javiercava.com](https://javiercava.com) · [Novedades del libro](/novedades.qmd) · [LinkedIn](https://www.linkedin.com/in/javier-cava-gonzalez/) · [YouTube](https://www.youtube.com/@JavierCavaInTech/videos) · [info@javiercava.com](mailto:info@javiercava.com)"
+    left: |
+      <img src="/marca/logo.webp" alt="Javier Cava" width="761" height="180" loading="lazy">
+
+      © 2026 Javier Cava González
+
+      Texto CC BY-NC-SA 4.0 · Código MIT
+    center: |
+      <div class="pie-grupo">
+
+      **El libro**
+
+      - [Capítulos](/libro/index.qmd)
+      - [Ejercicios](/ejercicios/index.qmd)
+      - [Base de conocimiento](/conocimiento/index.qmd)
+      - [Diario](/diario/index.qmd)
+      - [Escaparate](/escaparate/index.qmd)
+
+      </div>
+      <div class="pie-grupo">
+
+      **Más del libro**
+
+      - [Sobre el libro](/sobre.qmd)
+      - [Novedades y versiones](/novedades.qmd)
+      - [Suscripción](/suscripcion.qmd)
+
+      </div>
+      <div class="pie-grupo">
+
+      **javiercava.com**
+
+      - [Business Central](https://www.javiercava.com/business-central/)
+      - [IA en Business Central](https://www.javiercava.com/ia-en-business-central/)
+      - [Agentes](https://www.javiercava.com/agentes/)
+      - [Comunidad](https://www.javiercava.com/comunidad/)
+      - [Blog](https://www.javiercava.com/blog/)
+      - [Formación](https://www.javiercava.com/formacion/)
+
+      </div>
+      <div class="pie-grupo">
+
+      **Contacto**
+
+      - [Escríbeme](https://www.javiercava.com/contacto/)
+      - [Sobre mí](https://www.javiercava.com/sobre-mi/)
+      - [LinkedIn](https://www.linkedin.com/in/javier-cava-gonzalez/)
+      - [YouTube](https://www.youtube.com/@JavierCavaInTech)
+      - [info@javiercava.com](mailto:info@javiercava.com)
+
+      </div>
     right: "Obra independiente, no afiliada a Microsoft Corporation ni autorizada, patrocinada o aprobada por ella. Microsoft, Dynamics 365, Business Central y Copilot son marcas de Microsoft Corporation."
+
+filters:
+  - scripts/titulos.lua
 
 format:
   html:
-    theme:
-      light: [cosmo, tema.scss]
-      dark: [cosmo, tema.scss, tema-oscuro.scss]
+    theme: [cosmo, tema.scss]
     css: fuentes.css
+    highlight-style: a11y-dark
     include-in-header:
       text: |
+        <meta name="theme-color" content="#072649">
         <link rel="apple-touch-icon" href="/marca/apple-touch-icon.png">
+        <link rel="preload" href="/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+        <script src="/marca/libro.js"></script>
     toc: true
-    toc-depth: 3
+    toc-depth: 2
     toc-title: "En esta página"
     code-copy: true
     link-external-newwindow: true
     link-external-filter: '^(?:http:|https:)\/\/(?:www\.|libro\.)?javiercava\.com'
-    smooth-scroll: true
+    smooth-scroll: false
 
 execute:
   enabled: false
