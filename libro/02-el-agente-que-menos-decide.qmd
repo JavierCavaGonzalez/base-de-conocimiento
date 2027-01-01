@@ -14,12 +14,11 @@ ola-bc: 2026w2
   <div><span class="ficha-etiqueta">Parte</span> I · Entender</div>
   <div><span class="ficha-etiqueta">Nivel</span> Desde cero</div>
   <div><span class="ficha-etiqueta">Estado</span> <span class="chip chip-pendiente">pendiente</span></div>
-  <div><span class="ficha-etiqueta">Previsto</span> diciembre de 2026</div>
 </div>
 ```
 
 ::: {.callout-note title="Capítulo pendiente de escribir"}
-Este capítulo se escribe a partir de diciembre de 2026, después de estudiar y probar sus fuentes en el sandbox. Lo que ves es su plan: qué aprenderás, qué construirás y con qué herramientas. El plan puede cambiar cuando llegue su turno. Mientras tanto, puedes seguir el [diario](../diario/index.qmd).
+Este capítulo se escribe después de estudiar y probar sus fuentes en el sandbox. Lo que ves es su plan: qué aprenderás, qué construirás y con qué herramientas. El plan puede cambiar cuando llegue su turno. Mientras tanto, puedes seguir el [diario](../diario/index.qmd).
 :::
 
 ## Qué vas a aprender

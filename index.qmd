@@ -86,7 +86,7 @@ body-classes: portada-pagina
   <div class="caja cierre">
     <div>
       <h2>Un ejercicio <span class="oro">cada semana.</span></h2>
-      <p>La lista de espera y la suscripción todavía no están abiertas. Mientras tanto, el <a href="diario/index.html">diario</a> cuenta cómo avanza el estudio semana a semana.</p>
+      <p>La lista de espera y la suscripción todavía no están abiertas. Mientras tanto, puedes empezar por el <a href="libro/01-que-es-un-agente.html">capítulo 1</a>.</p>
     </div>
     <a class="boton boton-oro" href="suscripcion.html">Cómo funciona la suscripción</a>
   </div>
