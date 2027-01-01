@@ -4,7 +4,7 @@ toc: false
 ---
 
 ::: {.callout-note title="En preparación"}
-La lista de espera y la suscripción de pago todavía no están abiertas. Los precios y la plataforma están pendientes de confirmación.
+La lista de espera y la suscripción de pago todavía no están abiertas.
 :::
 
 ## Qué es gratis
@@ -23,7 +23,7 @@ La lista de espera y la suscripción de pago todavía no están abiertas. Los pr
 
 ## Precio
 
-6 euros al mes o 60 euros al año, IVA incluido. Quienes se suscriban antes del 31 de enero de 2027 pagan 50 euros al año mientras mantengan la suscripción. [no verificado: precios y condiciones pendientes de aprobación]
+Los precios se publicarán en esta página cuando se abra la suscripción.
 
 ## Lista de espera
 

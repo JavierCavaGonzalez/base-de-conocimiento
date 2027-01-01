@@ -26,7 +26,7 @@ toc: false
   <div class="capitulo-numero">1</div>
   <div class="capitulo-cuerpo">
     <h3 class="capitulo-titulo"><a href="01-que-es-un-agente.html">¿Qué es un agente (y qué no lo es)?</a></h3>
-    <p class="capitulo-meta"><span class="chip chip-nivel chip-nivel-desde-cero">Desde cero</span> <span class="chip chip-borrador">borrador</span> <span class="capitulo-previsto">diciembre de 2026</span></p>
+    <p class="capitulo-meta"><span class="chip chip-nivel chip-nivel-desde-cero">Desde cero</span> <span class="chip chip-borrador">borrador</span></p>
     <details>
       <summary>Qué aprendes y qué construyes</summary>
       <p class="capitulo-objetivo">Distinguir modelo, herramientas, bucle de ejecución, memoria y permisos; entender por qué un ERP cambia las reglas (dinero real, transacciones, permisos, auditoría) y fijar el vocabulario del libro.</p>
@@ -38,7 +38,7 @@ toc: false
   <div class="capitulo-numero">2</div>
   <div class="capitulo-cuerpo">
     <h3 class="capitulo-titulo"><a href="02-el-agente-que-menos-decide.html">La tesis: el agente que menos decide</a></h3>
-    <p class="capitulo-meta"><span class="chip chip-nivel chip-nivel-desde-cero">Desde cero</span> <span class="chip chip-pendiente">pendiente</span> <span class="capitulo-previsto">diciembre de 2026</span></p>
+    <p class="capitulo-meta"><span class="chip chip-nivel chip-nivel-desde-cero">Desde cero</span> <span class="chip chip-pendiente">pendiente</span></p>
     <details>
       <summary>Qué aprendes y qué construyes</summary>
       <p class="capitulo-objetivo">Explicar la tesis del libro y traducir a un ERP los siete principios de Nadella sobre tratar los modelos de IA como riesgo interno; separar inteligencia (el modelo), arnés (la orquestación) y espacio de acción (lo que puede tocar); distinguir un flujo con control explícito de un agente autónomo.</p>
@@ -256,7 +256,7 @@ toc: false
   <header class="parte-cabecera">
     <h2 class="parte-titulo">Versiones y ritmo</h2>
   </header>
-  <p>El libro se publica por versiones con el nombre de la versión de Business Central sobre la que se verificó el texto: <strong>2026.2</strong> (desde el 1 de diciembre de 2026, sobre Business Central 29), <strong>2027.1</strong> (prevista para mayo de 2027) y <strong>2027.2</strong> (prevista para noviembre de 2027), con revisiones intermedias (2026.2.1, …) cuando cambie algo relevante: una versión mayor de Agent Framework, una vista previa que pasa a producción o una errata.</p>
+  <p>El libro se publica por versiones con el nombre de la versión de Business Central sobre la que se verificó el texto: <strong>2026.2</strong> (en preparación, sobre Business Central 29), <strong>2027.1</strong> (prevista para mayo de 2027) y <strong>2027.2</strong> (prevista para noviembre de 2027), con revisiones intermedias (2026.2.1, …) cuando cambie algo relevante: una versión mayor de Agent Framework, una vista previa que pasa a producción o una errata.</p>
   <p>Cada capítulo se trabaja durante cuatro semanas: tres ejercicios y una síntesis. Las fechas de inicio que ves en cada capítulo son orientativas y se ajustan al terminar cada parte.</p>
 </section>
 
