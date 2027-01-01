@@ -8,136 +8,87 @@ body-classes: portada-pagina
 ---
 
 ```{=html}
-<section class="banda-azul">
-  <div class="ancho portada">
-    <div>
-      <p class="portada-contexto">Libro vivo · Gratis y en abierto</p>
-      <h1>IA y agentes en Business Central</h1>
-      <p class="portada-pregunta">¿Le darías las llaves del ERP a un agente?</p>
-      <p class="portada-tesis">La respuesta que defiende este libro, y que cada capítulo pone a prueba, es que <strong>el agente que mejor funciona en un ERP es el que menos decide por su cuenta</strong>. No el que menos hace: el que menos decide sin que nadie lo revise, con permisos propios y dejando rastro de lo que hizo. Escrito por un consultor funcional para consultores de Business Central que empiezan de cero en inteligencia artificial.</p>
-      <p class="portada-acciones">
-        <a class="btn-primario" href="libro/01-que-es-un-agente.html">Empezar por el capítulo 1</a>
-        <a class="btn-secundario" href="libro/index.html">Ver el índice completo</a>
-      </p>
+<section class="portada">
+  <div class="caja">
+    <div class="portada-cab">
+      <div>
+        <h1>IA y agentes <span class="oro">en Business Central.</span></h1>
+        <p class="portada-pregunta">¿Le darías las llaves del ERP a un agente?</p>
+      </div>
+      <div>
+        <p class="portada-tesis">La respuesta que defiende este libro, y que cada capítulo pone a prueba, es que <strong>el agente que mejor funciona en un ERP es el que menos decide por su cuenta</strong>. No el que menos hace: el que menos decide sin que nadie lo revise, con permisos propios y dejando rastro de lo que hizo. Escrito por un consultor funcional para consultores de Business Central que empiezan de cero en inteligencia artificial.</p>
+        <p class="acciones">
+          <a class="boton boton-oro" href="libro/01-que-es-un-agente.html">Empezar por el capítulo 1</a>
+          <a class="boton boton-linea" href="libro/index.html">Ver los capítulos</a>
+        </p>
+      </div>
     </div>
-    <div class="matriz" aria-label="Matriz de decisiones de un pedido de venta">
-      <p class="matriz-titulo">Matriz de decisiones</p>
-      <p class="matriz-sub">Un pedido de venta en CRONUS ES: quién decide en cada paso</p>
-      <table>
-        <thead><tr><th>Paso</th><th>Decide</th><th>Rastro</th></tr></thead>
-        <tbody>
-          <tr><td class="paso">Leer el pedido del cliente</td><td><span class="quien quien-agente">agente</span></td><td class="rastro">tarea del agente</td></tr>
-          <tr><td class="paso">Comprobar existencias y precios</td><td><span class="quien quien-agente">agente</span></td><td class="rastro">consulta registrada</td></tr>
-          <tr><td class="paso">Proponer la oferta</td><td><span class="quien quien-agente">agente</span></td><td class="rastro">borrador para revisar</td></tr>
-          <tr><td class="paso">Cambiar un precio o un descuento</td><td><span class="quien quien-regla">regla</span></td><td class="rastro">nunca el agente</td></tr>
-          <tr><td class="paso">Registrar el pedido</td><td><span class="quien quien-persona">persona</span></td><td class="rastro">registro de cambios</td></tr>
-        </tbody>
-      </table>
-      <p class="matriz-pie">La herramienta del capítulo 2. Cada capítulo la rellena con lo que se observa en el sandbox.</p>
-    </div>
-  </div>
-</section>
-
-<section class="banda-gris">
-  <div class="ancho">
+    <figure class="matriz">
+      <figcaption><b>Quién decide en cada paso de un pedido de venta</b>La matriz de decisiones del capítulo 2, con la empresa CRONUS ES. Cada capítulo la rellena con lo que se observa en el sandbox.</figcaption>
+      <ol>
+        <li><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-30 -30H30V38H-30Z"/><path class="d" d="M-13 -40H13V-22H-13Z"/><path class="d d-fino" d="M-16 -4H-12M-2 -4H18M-16 10H-12M-2 10H18M-16 24H-12M-2 24H10"/></svg><b>Leer el pedido del cliente</b><small>tarea del agente</small><span class="quien quien-agente">decide el agente</span></li>
+        <li><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-36 -16H36V36H-36Z"/><path class="d" d="M-36 -16-24 -36H24L36 -16"/><path class="d d-fino" d="M-9 -16V4H9V-16"/></svg><b>Comprobar existencias y precios</b><small>consulta registrada</small><span class="quien quien-agente">decide el agente</span></li>
+        <li><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d d-hueco" d="M-31 -40H31V19L12 40H-31Z"/><path class="d" d="M12 40V19H31"/><path class="d d-fino" d="M-17 -20H17M-17 -4H17M-17 12H0"/></svg><b>Proponer la oferta</b><small>borrador para revisar</small><span class="quien quien-agente">decide el agente</span></li>
+        <li><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-30 -6H30V40H-30Z"/><path class="d" d="M-19 -6V-22C-19 -46 19 -46 19 -22V-6"/><circle class="d-gota" cx="0" cy="12" r="5"/><path class="d d-oro" d="M0 14V25"/></svg><b>Cambiar un precio o un descuento</b><small>nunca el agente</small><span class="quien quien-regla">lo fija una regla</span></li>
+        <li><span class="nota">aquí decides tú</span><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d d-oro" d="M0 -48 48 0 0 48-48 0Z"/><circle class="d d-oro" cx="0" cy="-10" r="9"/><path class="d d-oro" d="M-17 20C-17 2 17 2 17 20"/></svg><b>Registrar el pedido</b><small>registro de cambios</small><span class="quien quien-persona">decide una persona</span></li>
+      </ol>
+    </figure>
     <p class="estado-libro"><strong>Estado del libro:</strong> en construcción. Catorce capítulos planificados, de cero a avanzado; el capítulo 1 y el ejercicio 0 están en borrador. Primera versión prevista: 2026.2, sobre Business Central 29. Todo lo que ves tiene su fuente; lo que no se ha podido comprobar está marcado como [no verificado].</p>
   </div>
 </section>
 
-<section class="banda-blanca bloque">
-  <div class="ancho">
-    <h2 class="bloque-titulo">Qué encontrarás aquí</h2>
-    <p class="bloque-intro">Cuatro cosas que crecen juntas: el texto del libro, los ejercicios, el material de estudio y lo que se construye por el camino.</p>
-    <div class="secciones">
-      <div>
-        <h3><a href="libro/index.html">El libro</a></h3>
-        <p>Catorce capítulos en cuatro partes, gratis y en abierto. Se escriben a medida que se estudian y se prueban en un sandbox, y se revisan con cada versión de Business Central.</p>
-      </div>
-      <div>
-        <h3><a href="ejercicios/index.html">Ejercicios</a></h3>
-        <p>Un ejercicio práctico a la semana para hacer en tu propio sandbox con datos de demostración. El enunciado siempre es gratis; la solución paso a paso es para suscriptores. El ejercicio 0 va entero.</p>
-      </div>
-      <div>
-        <h3><a href="conocimiento/index.html">Base de conocimiento</a></h3>
-        <p>Fichas de las fuentes que alimentan el libro, conceptos explicados para consultores funcionales y laboratorios hechos en el sandbox, con su resultado, funcione o no.</p>
-      </div>
-      <div>
-        <h3><a href="escaparate/index.html">Escaparate</a></h3>
-        <p>Los proyectos que nacen del libro: qué hacen, en qué estado están y, sobre todo, qué decide el agente y qué decide la persona.</p>
-      </div>
+<section class="papel tramo">
+  <div class="caja">
+    <div class="tramo-cab">
+      <h2>El mapa <span class="oro">del libro.</span></h2>
+      <p>Cuatro partes que van de cero a avanzado. Los controles se aprenden antes de construir el primer agente propio, porque es lo que un consultor tiene que explicar y defender ante un cliente.</p>
     </div>
-  </div>
-</section>
-
-<section class="banda-gris bloque">
-  <div class="ancho">
-    <h2 class="bloque-titulo">El mapa del libro</h2>
-    <p class="bloque-intro">Cuatro partes que van de cero a avanzado. Los controles se aprenden antes de construir el primer agente propio, porque es lo que un consultor tiene que explicar y defender ante un cliente.</p>
-    <div class="mapa">
-      <div>
-        <p class="mapa-parte">Parte I</p>
-        <h3>Entender</h3>
-        <p class="mapa-caps">Capítulos 1 a 4</p>
-        <p>Qué es un agente, qué defiende este libro, el Copilot de serie y los agentes que ya trae Business Central.</p>
-        <div class="nivel-medidor"><i class="on"></i><i></i><i></i><i></i><span>Desde cero</span></div>
-      </div>
-      <div>
-        <p class="mapa-parte">Parte II</p>
-        <h3>Controlar</h3>
-        <p class="mapa-caps">Capítulos 5 y 6</p>
-        <p>Permisos, identidad en Entra, auditoría y evaluación: medir en vez de confiar.</p>
-        <div class="nivel-medidor"><i class="on"></i><i class="on"></i><i></i><i></i><span>Básico</span></div>
-      </div>
-      <div>
-        <p class="mapa-parte">Parte III</p>
-        <h3>Construir</h3>
-        <p class="mapa-caps">Capítulos 7 a 12</p>
-        <p>Agent Designer, Copilot Studio y MCP, Agent Framework y Logic Apps, Foundry, AL, protocolos y seguridad.</p>
-        <div class="nivel-medidor"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span>Medio a avanzado</span></div>
-      </div>
-      <div>
-        <p class="mapa-parte">Parte IV</p>
-        <h3>Operar</h3>
-        <p class="mapa-caps">Capítulos 13 y 14</p>
-        <p>La torre de control para supervisar agentes y el paso a producción con un cliente.</p>
-        <div class="nivel-medidor"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span>Avanzado</span></div>
-      </div>
-    </div>
+    <ol class="mapa">
+      <li><a href="libro/index.html#parte-i"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-6 38H-38V-42H20V-14"/><path class="d d-fino" d="M-26 -26H8M-26 -11H-10M-26 4H-14"/><circle class="d" cx="12" cy="12" r="18"/><path class="d d-oro" d="M25 25 43 43"/></svg><b>Entender</b><small>Capítulos 1 a 4<br>Desde cero</small><span>Qué es un agente, qué defiende este libro, el Copilot de serie y los agentes que ya trae Business Central.</span></a></li>
+      <li><a href="libro/index.html#parte-ii"><svg viewBox="-54 -54 108 108" aria-hidden="true"><circle class="d" cx="-24" cy="0" r="19"/><circle class="d-punto" cx="-29" cy="0" r="4"/><path class="d" d="M-5 0H46V16M29 0V12"/></svg><b>Controlar</b><small>Capítulos 5 y 6<br>Básico</small><span>Permisos, identidad en Entra, auditoría y evaluación: medir en vez de confiar.</span></a></li>
+      <li><a href="libro/index.html#parte-iii"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-22 -26-46 0-22 26M22 -26 46 0 22 26"/><path class="d d-oro" d="M8 -36-8 36"/></svg><b>Construir</b><small>Capítulos 7 a 12<br>Medio a avanzado</small><span>Agent Designer, Copilot Studio y MCP, Agent Framework y Logic Apps, Foundry, AL, protocolos y seguridad.</span></a></li>
+      <li><a href="libro/index.html#parte-iv"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-46 -40H22V16H-46Z"/><path class="d d-fino" d="M-46 -27H22M-37 -33.5H-36.9"/><path class="d d-tapa" d="M-12 -14H22V35H-12Z"/><path class="d d-tapa" d="M23 1H46V43H23Z"/><circle class="d d-oro" cx="34.5" cy="21" r="4.5"/></svg><b>Operar</b><small>Capítulos 13 y 14<br>Avanzado</small><span>La torre de control para supervisar agentes y el paso a producción con un cliente.</span></a></li>
+    </ol>
     <p class="mapa-enlace"><a href="libro/index.html">Ver los catorce capítulos y el índice por herramienta</a></p>
   </div>
 </section>
 
-<section class="banda-blanca bloque">
-  <div class="ancho">
-    <h2 class="bloque-titulo">Cómo se escribe</h2>
-    <div class="principios">
-      <div>
-        <h3>Cada afirmación lleva su fuente</h3>
-        <p>Libro y apartado, o página de Microsoft Learn con su fecha de actualización. El registro completo de fuentes es público.</p>
-      </div>
-      <div>
-        <h3>Lo no verificado se dice</h3>
-        <p>Lo que no se ha podido comprobar queda marcado como [no verificado] y listado al final de cada capítulo.</p>
-      </div>
-      <div>
-        <h3>Cada página dice en qué estado está</h3>
-        <p>Borrador, aprobado o final, y la versión de Business Central con la que se escribió.</p>
-      </div>
-      <div>
-        <h3>Solo datos de demostración</h3>
-        <p>Todo se prueba en la empresa CRONUS ES de un sandbox. Nunca datos de clientes.</p>
-      </div>
+<section class="tramo">
+  <div class="caja">
+    <div class="tramo-cab">
+      <h2>Qué encontrarás <span class="oro">aquí.</span></h2>
+      <p>Cuatro cosas que crecen juntas: el texto del libro, los ejercicios, el material de estudio y lo que se construye por el camino.</p>
+    </div>
+    <div class="filas">
+      <a href="libro/index.html"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M0 -27C-12 -36-30 -37-45 -31V31C-30 25-12 26 0 35 12 26 30 25 45 31V-31C30 -37 12 -36 0 -27ZM0 -27V35"/><path class="d d-fino" d="M-35 -15-10 -13M-35 -1-10 1M-35 13-10 15M10 -13 35 -15M10 15 35 13"/><path class="d d-oro" d="M11 1H21M29 -7V7"/></svg><b>El libro</b><span>Catorce capítulos en cuatro partes, gratis y en abierto. Se escriben a medida que se estudian y se prueban en un sandbox, y se revisan con cada versión de Business Central.</span></a>
+      <a href="ejercicios/index.html"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-32 -42H32V42H-32Z"/><path class="d d-oro" d="M-22 -22-17 -16-8 -28M-22 2-17 8-8 -4"/><path class="d d-fino" d="M2 -21H20M2 3H20M-21 26H20"/></svg><b>Ejercicios</b><span>Un ejercicio práctico a la semana para hacer en tu propio sandbox con datos de demostración. El enunciado siempre es gratis; la solución paso a paso es para suscriptores. El ejercicio 0 va entero.</span></a>
+      <a href="conocimiento/index.html"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-28 -12H40V40H-28Z"/><path class="d" d="M-36 28V-22H30M-44 16V-32H20"/><path class="d d-fino" d="M-16 4H26M-16 16H26M-16 28H6"/></svg><b>Base de conocimiento</b><span>Fichas de las fuentes que alimentan el libro, conceptos explicados para consultores funcionales y laboratorios hechos en el sandbox, con su resultado, funcione o no.</span></a>
+      <a href="escaparate/index.html"><svg viewBox="-54 -54 108 108" aria-hidden="true"><path class="d" d="M-46 -40H22V16H-46Z"/><path class="d d-fino" d="M-46 -27H22M-37 -33.5H-36.9"/><path class="d d-tapa" d="M-12 -14H22V35H-12Z"/><path class="d d-tapa" d="M23 1H46V43H23Z"/><circle class="d d-oro" cx="34.5" cy="21" r="4.5"/></svg><b>Escaparate</b><span>Los proyectos que nacen del libro: qué hacen, en qué estado están y, sobre todo, qué decide el agente y qué decide la persona.</span></a>
     </div>
   </div>
 </section>
 
-<section class="banda-azul banda-cta">
-  <div class="ancho">
+<section class="tramo">
+  <div class="caja">
+    <div class="tramo-cab">
+      <h2>Cómo <span class="oro">se escribe.</span></h2>
+    </div>
+    <div class="filas sin-dibujo">
+      <div><h3>Cada afirmación lleva su fuente</h3><p>Libro y apartado, o página de Microsoft Learn con su fecha de actualización. El registro completo de fuentes es público.</p></div>
+      <div><h3>Lo no verificado se dice</h3><p>Lo que no se ha podido comprobar queda marcado como [no verificado] y listado al final de cada capítulo.</p></div>
+      <div><h3>Cada página dice en qué estado está</h3><p>Borrador, aprobado o final, y la versión de Business Central con la que se escribió.</p></div>
+      <div><h3>Solo datos de demostración</h3><p>Todo se prueba en la empresa CRONUS ES de un sandbox. Nunca datos de clientes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="tramo">
+  <div class="caja cierre">
     <div>
-      <h2>Un ejercicio cada semana</h2>
+      <h2>Un ejercicio <span class="oro">cada semana.</span></h2>
       <p>La lista de espera se abre el 14 de noviembre de 2026 y la suscripción, el 1 de diciembre. Mientras tanto, el <a href="diario/index.html">diario</a> cuenta cómo avanza el estudio semana a semana.</p>
     </div>
-    <a class="btn-primario" href="suscripcion.html">Cómo funciona la suscripción</a>
+    <a class="boton boton-oro" href="suscripcion.html">Cómo funciona la suscripción</a>
   </div>
 </section>
 ```
