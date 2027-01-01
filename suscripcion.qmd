@@ -4,7 +4,7 @@ toc: false
 ---
 
 ::: {.callout-note title="En preparación"}
-La lista de espera se abre el 14 de noviembre de 2026 y la suscripción de pago, el 1 de diciembre de 2026. Los precios y la plataforma están pendientes de confirmación.
+La lista de espera y la suscripción de pago todavía no están abiertas. Los precios y la plataforma están pendientes de confirmación.
 :::
 
 ## Qué es gratis
@@ -27,4 +27,4 @@ La lista de espera se abre el 14 de noviembre de 2026 y la suscripción de pago,
 
 ## Lista de espera
 
-El formulario de la lista de espera se publicará aquí el 14 de noviembre de 2026. Mientras tanto, puedes seguir el [diario](diario/index.qmd) y empezar por el [capítulo 1](libro/01-que-es-un-agente.qmd).
+El formulario de la lista de espera se publicará en esta página. Mientras tanto, puedes seguir el [diario](diario/index.qmd) y empezar por el [capítulo 1](libro/01-que-es-un-agente.qmd).

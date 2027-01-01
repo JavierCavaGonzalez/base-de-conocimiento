@@ -16,7 +16,7 @@ body-classes: portada-pagina
         <p class="portada-pregunta">¿Le darías las llaves del ERP a un agente?</p>
       </div>
       <div>
-        <p class="portada-tesis">La respuesta que defiende este libro, y que cada capítulo pone a prueba, es que <strong>el agente que mejor funciona en un ERP es el que menos decide por su cuenta</strong>. No el que menos hace: el que menos decide sin que nadie lo revise, con permisos propios y dejando rastro de lo que hizo. Escrito por un consultor funcional para consultores de Business Central que empiezan de cero en inteligencia artificial.</p>
+        <p class="portada-tesis">La respuesta que defiende este libro, y que cada capítulo pone a prueba, es que <strong>el agente que mejor funciona en un ERP es el que menos decide por su cuenta</strong>. No el que menos hace: el que menos decide sin que nadie lo revise, con permisos propios y dejando rastro de lo que hizo. Escrito por un consultor de Business Central para consultores que empiezan de cero en inteligencia artificial.</p>
         <p class="acciones">
           <a class="boton boton-oro" href="libro/01-que-es-un-agente.html">Empezar por el capítulo 1</a>
           <a class="boton boton-linea" href="libro/index.html">Ver los capítulos</a>
@@ -86,7 +86,7 @@ body-classes: portada-pagina
   <div class="caja cierre">
     <div>
       <h2>Un ejercicio <span class="oro">cada semana.</span></h2>
-      <p>La lista de espera se abre el 14 de noviembre de 2026 y la suscripción, el 1 de diciembre. Mientras tanto, el <a href="diario/index.html">diario</a> cuenta cómo avanza el estudio semana a semana.</p>
+      <p>La lista de espera y la suscripción todavía no están abiertas. Mientras tanto, el <a href="diario/index.html">diario</a> cuenta cómo avanza el estudio semana a semana.</p>
     </div>
     <a class="boton boton-oro" href="suscripcion.html">Cómo funciona la suscripción</a>
   </div>

@@ -5,7 +5,7 @@ toc: false
 
 ## El autor
 
-Javier Cava González es consultor funcional de Microsoft Dynamics 365 Business Central en Aitana. No programa: aprueba lo que se construye. Este libro es su cuaderno de estudio sobre inteligencia artificial y agentes en el ERP, escrito en abierto mientras aprende y prueba en un sandbox.
+Javier Cava González es Senior Consultant & AI Architect, especializado en Microsoft Dynamics 365 Business Central, y trabaja en Aitana. Desde 2022 participa en implantaciones de Business Central para empresas de distribución, retail y fabricación. Este libro reúne lo que estudia y lo que prueba en un sandbox sobre inteligencia artificial y agentes en el ERP, escrito en abierto.
 
 Charlas: Bizz Summit Madrid, 3 de octubre de 2026; BC Waves Barcelona, 14 de noviembre de 2026, «¿Le darías las llaves del ERP a un agente?».
 
